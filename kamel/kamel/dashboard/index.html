@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Analisis & Pemetaan Tren Sumber Serangan Jaringan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Dashboard Analisis & Pemetaan Tren Sumber Serangan Jaringan berbasis geolokasi, IP, waktu, clustering DBSCAN, dan prediksi ML." />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <!-- Hilangin error favicon 404 -->
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Header -->
+    <header class="app-header">
+      <h1>Analisis & Pemetaan Tren Sumber Serangan Jaringan</h1>
+      <p class="subtitle">Visualisasi serangan berdasarkan waktu, negara, jenis serangan, clustering DBSCAN, dan prediksi ML.</p>
+    </header>
+
+    <!-- Filters -->
+    <section class="filters" id="filters">
+      <div class="filter-group">
+        <label for="clusterSelect">Cluster</label>
+        <select id="clusterSelect"><option value="all">Semua</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="countrySelect">Negara</label>
+        <select id="countrySelect"><option value="all">Semua</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="attackSelect">Jenis Serangan</label>
+        <select id="attackSelect"><option value="all">Semua</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="monthSelect">Bulan</label>
+        <select id="monthSelect"><option value="all">Semua</option></select>
+      </div>
+      <div class="filter-group">
+        <label for="weekSelect">Minggu</label>
+        <select id="weekSelect"><option value="all">Semua</option></select>
+      </div>
+      <div class="filter-actions">
+        <button id="resetBtn" class="btn ghost">Reset</button>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <main class="dashboard-grid">
+      <!-- Analisis -->
+      <div class="panel span-2">
+        <h3>Distribusi Serangan per Jam</h3>
+        <canvas id="hourChart"></canvas>
+      </div>
+      <div class="panel">
+        <h3>Serangan per Hari</h3>
+        <canvas id="dayChart"></canvas>
+      </div>
+      <div class="panel">
+        <h3>Top 20 Jenis Serangan</h3>
+        <canvas id="attackChart"></canvas>
+      </div>
+      <div class="panel">
+        <h3>Top 20 Negara Asal</h3>
+        <canvas id="countryChart"></canvas>
+      </div>
+      <div class="panel">
+        <h3>Top 20 Sumber IP</h3>
+        <canvas id="ipChart"></canvas>
+      </div>
+      <div class="panel span-2">
+        <h3>Peta & Cluster (DBSCAN)</h3>
+        <div id="map"></div>
+        <div class="legend" id="clusterLegend"></div>
+      </div>
+      <div class="panel">
+        <h3>Ringkasan Global</h3>
+        <ul id="summaryList"></ul>
+      </div>
+      <div class="panel">
+        <h3>Ringkasan Cluster</h3>
+        <div id="clusterSummaryPanel" class="cluster-summary"></div>
+      </div>
+      <div class="panel span-2">
+        <h3>Heatmap Jam x Hari</h3>
+        <canvas id="heatmapChart"></canvas>
+      </div>
+
+      <!-- Prediksi -->
+      <div class="panel span-2">
+        <h3>Prediksi Serangan Agustus (per Jam)</h3>
+        <div class="filter-group">
+          <label for="predWeekSelect">Filter Minggu (Agustus)</label>
+          <select id="predWeekSelect">
+            <option value="all">Semua</option>
+            <option value="1">Minggu 1</option>
+            <option value="2">Minggu 2</option>
+            <option value="3">Minggu 3</option>
+            <option value="4">Minggu 4</option>
+          </select>
+        </div>
+        <canvas id="forecastHourChart"></canvas>
+      </div>
+      <div class="panel span-2">
+        <h3>Prediksi Serangan Agustus (per Hari)</h3>
+        <canvas id="forecastDayChart"></canvas>
+      </div>
+
+
+      <!-- Evaluasi ML -->
+      <div class="panel span-2">
+        <h3>Evaluasi Model Random Forest</h3>
+        <pre id="mlMetrics"></pre>
+        <table id="mlMetricsTable" border="1" style="margin-top:10px;width:100%;border-collapse:collapse;"></table>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">&copy; 2025</footer>
+  </div>
+
+  <!-- JS Libraries -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-chart-matrix@1.3.0/dist/chartjs-chart-matrix.min.js"></script>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>

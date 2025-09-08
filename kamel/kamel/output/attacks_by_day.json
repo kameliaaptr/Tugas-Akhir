@@ -1,0 +1,30 @@
+[
+  {
+    "day_of_week":"Monday",
+    "total_attacks":17007
+  },
+  {
+    "day_of_week":"Tuesday",
+    "total_attacks":25432
+  },
+  {
+    "day_of_week":"Wednesday",
+    "total_attacks":21569
+  },
+  {
+    "day_of_week":"Thursday",
+    "total_attacks":17900
+  },
+  {
+    "day_of_week":"Friday",
+    "total_attacks":25554
+  },
+  {
+    "day_of_week":"Saturday",
+    "total_attacks":31473
+  },
+  {
+    "day_of_week":"Sunday",
+    "total_attacks":38892
+  }
+]

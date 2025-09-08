@@ -1,0 +1,82 @@
+[
+  {
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":56841
+  },
+  {
+    "Attack Name":"DirBuster.Web.Server.Scanner",
+    "Count":15522
+  },
+  {
+    "Attack Name":"AWStats.Rawlog.Plugin.Logfile.Parameter.Input.Validation",
+    "Count":9551
+  },
+  {
+    "Attack Name":"ffuf.Web.Fuzzer",
+    "Count":9513
+  },
+  {
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":7070
+  },
+  {
+    "Attack Name":"ZGrab.Scanner",
+    "Count":6843
+  },
+  {
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":6288
+  },
+  {
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":6281
+  },
+  {
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":6256
+  },
+  {
+    "Attack Name":"HTTP.Request.URI.Path.Traversal",
+    "Count":4262
+  },
+  {
+    "Attack Name":"Censys.io.Scanner",
+    "Count":3971
+  },
+  {
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":3555
+  },
+  {
+    "Attack Name":"Atlassian.Confluence.CVE-2021-26084.Remote.Code.Execution",
+    "Count":1339
+  },
+  {
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":1335
+  },
+  {
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":1133
+  },
+  {
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":1132
+  },
+  {
+    "Attack Name":"SystemBC.Botnet",
+    "Count":1011
+  },
+  {
+    "Attack Name":"Apache.Log4j.Error.Log.Remote.Code.Execution",
+    "Count":963
+  },
+  {
+    "Attack Name":"HTTP.GET.Request.Path.Traversal",
+    "Count":838
+  },
+  {
+    "Attack Name":"Apache.Struts.2.ClassLoader.Parameter.Interceptor",
+    "Count":787
+  }
+]

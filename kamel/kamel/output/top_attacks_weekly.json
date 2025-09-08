@@ -1,0 +1,1082 @@
+[
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":4619
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":3326
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":2847
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":2372
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"HTTP.Request.URI.Path.Traversal",
+    "Count":2313
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":1541
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":804
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":529
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Grafana.Labs.Grafana.Plugin.Path.Traversal",
+    "Count":462
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":392
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Apache.Log4j.Error.Log.Remote.Code.Execution",
+    "Count":339
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"WordPress.HTTP.Path.Traversal",
+    "Count":314
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":223
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Atlassian.Confluence.CVE-2021-26084.Remote.Code.Execution",
+    "Count":182
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":158
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Weaver.E-Cology.Beanshell.Remote.Code.Execution",
+    "Count":155
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":136
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Apache.Struts.2.OGNL.Script.Injection",
+    "Count":130
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"HTTP.GET.Request.Path.Traversal",
+    "Count":123
+  },
+  {
+    "month":6,
+    "week_of_month":1,
+    "Attack Name":"Generic.XXE.Detection",
+    "Count":107
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":1740
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":1615
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":914
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":693
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"HTTP.Request.URI.Path.Traversal",
+    "Count":508
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"HTTP.Header.SQL.Injection",
+    "Count":479
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":383
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":369
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":338
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":302
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":234
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"HTTP.Referer.Header.SQL.Injection",
+    "Count":217
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":198
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Multiple.Routers.GPON.formLogin.Remote.Command.Injection",
+    "Count":191
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":183
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":181
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Apache.HTTP.Server.mod_rpaf.X_Forwarded_For.DoS",
+    "Count":179
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"WordPress.REST.API.Username.Enumeration.Information.Disclosure",
+    "Count":150
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"HTTP.GET.Request.Path.Traversal",
+    "Count":148
+  },
+  {
+    "month":6,
+    "week_of_month":2,
+    "Attack Name":"Ghost.CMS.static-theme.js.Path.Traversal",
+    "Count":121
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":2485
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":903
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":485
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":279
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"TBK.DVR.SOSTREAMAX.Command.Injection",
+    "Count":239
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":233
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"WordPress.REST.API.Username.Enumeration.Information.Disclosure",
+    "Count":218
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Multiple.Routers.GPON.formLogin.Remote.Command.Injection",
+    "Count":156
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":155
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"MS.Exchange.Server.Autodiscover.Remote.Code.Execution",
+    "Count":72
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution",
+    "Count":49
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":43
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"VMware.Workspace.ONE.Access.Catalog.Remote.Code.Execution",
+    "Count":34
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"PHP.Malicious.Shell",
+    "Count":13
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Apache.Axis2.Default.Password.Access",
+    "Count":12
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":12
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Apache.Solr.SolrResourceLoader.Path.Traversal",
+    "Count":11
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Generic.XXE.Detection",
+    "Count":11
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"PHP.CGI.Argument.Injection",
+    "Count":11
+  },
+  {
+    "month":6,
+    "week_of_month":3,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":9
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"DirBuster.Web.Server.Scanner",
+    "Count":15522
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":3502
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":824
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":537
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":417
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":171
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":151
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Multiple.Routers.GPON.formLogin.Remote.Command.Injection",
+    "Count":124
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":121
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":109
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"AndroxGh0st.Malware",
+    "Count":92
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"WordPress.REST.API.Username.Enumeration.Information.Disclosure",
+    "Count":84
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Laravel.Ignition.Phar.Stream.Wrapper.Insecure.Deserialization",
+    "Count":81
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"MS.Exchange.Server.Autodiscover.Remote.Code.Execution",
+    "Count":71
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":65
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"MS.Exchange.Server.ProxyRequestHandler.Remote.Code.Execution",
+    "Count":62
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"PHP.CGI.Argument.Injection",
+    "Count":48
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":44
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"TBK.DVR.SOSTREAMAX.Command.Injection",
+    "Count":42
+  },
+  {
+    "month":6,
+    "week_of_month":4,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":35
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":900
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":352
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":191
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":165
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"AndroxGh0st.Malware",
+    "Count":105
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":97
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":45
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Laravel.Ignition.Phar.Stream.Wrapper.Insecure.Deserialization",
+    "Count":38
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":36
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"MS.Exchange.Server.Autodiscover.Remote.Code.Execution",
+    "Count":25
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"HTTP.Request.URI.Path.Traversal",
+    "Count":24
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Multiple.Routers.GPON.formLogin.Remote.Command.Injection",
+    "Count":20
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":18
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"ELFinder.Connector.Minimal.php.Arbitrary.File.Upload",
+    "Count":15
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"WordPress.ChopSlider3.id.SQLi.Scanner.Attempt",
+    "Count":15
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":14
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":14
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"WordPress.DragAndDrop.Multi.File.Uploader.Arbitrary.File.Upload",
+    "Count":14
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"WordPress.REST.API.Username.Enumeration.Information.Disclosure",
+    "Count":13
+  },
+  {
+    "month":6,
+    "week_of_month":5,
+    "Attack Name":"TBK.DVR.SOSTREAMAX.Command.Injection",
+    "Count":11
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"AWStats.Rawlog.Plugin.Logfile.Parameter.Input.Validation",
+    "Count":9551
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":8139
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":2383
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"HTTP.Request.URI.Path.Traversal",
+    "Count":1327
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Atlassian.Confluence.CVE-2021-26084.Remote.Code.Execution",
+    "Count":939
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":916
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":913
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":857
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Apache.Struts.2.ClassLoader.Parameter.Interceptor",
+    "Count":787
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":782
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Apache.Log4j.Error.Log.Remote.Code.Execution",
+    "Count":590
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":534
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":523
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"HTTP.GET.Request.Path.Traversal",
+    "Count":498
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"HTPasswd.Access",
+    "Count":470
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":444
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Lighttpd.connection_read_header_more.DoS",
+    "Count":388
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"Ghost.CMS.static-theme.js.Path.Traversal",
+    "Count":306
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"MS.IIS.Web.Server.Path.Traversal",
+    "Count":305
+  },
+  {
+    "month":7,
+    "week_of_month":1,
+    "Attack Name":"XStream.HashSet.Input.Stream.Manipulation.DoS",
+    "Count":262
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":16332
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":1511
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":1065
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":1023
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":499
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":296
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":204
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"AndroxGh0st.Malware",
+    "Count":174
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Mirai.Botnet",
+    "Count":171
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":107
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Generic.XXE.Detection",
+    "Count":88
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":88
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":82
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"DrayTek.Devices.mainfunction.cgi.Command.Injection",
+    "Count":79
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":77
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Atlassian.Confluence.CVE-2021-26084.Remote.Code.Execution",
+    "Count":76
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Yifan.YF325.httpd.debug.credentials.Authentication.Bypass",
+    "Count":75
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"TP-Link.Archer.AX21.luci.stok.Command.Injection",
+    "Count":72
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":70
+  },
+  {
+    "month":7,
+    "week_of_month":2,
+    "Attack Name":"MS.Exchange.Server.Autodiscover.Remote.Code.Execution",
+    "Count":65
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":20665
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"ffuf.Web.Fuzzer",
+    "Count":9502
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":1849
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":1418
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":1069
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":667
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":498
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Bash.Function.Definitions.Remote.Code.Execution",
+    "Count":456
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":451
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":278
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Cross.Site.Scripting",
+    "Count":226
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Hikvision.Products.SDK.WebLanguage.Tag.Command.Injection",
+    "Count":221
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Mirai.Botnet",
+    "Count":187
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Weaver.E-Cology.Beanshell.Remote.Code.Execution",
+    "Count":183
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Citrix.SD-WAN.Center.Command.Injection",
+    "Count":168
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Apache.Struts.2.OGNL.Script.Injection",
+    "Count":164
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Generic.XXE.Detection",
+    "Count":143
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Laravel.Ignition.Phar.Stream.Wrapper.Insecure.Deserialization",
+    "Count":138
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"HTTP.URI.Java.Code.Injection",
+    "Count":136
+  },
+  {
+    "month":7,
+    "week_of_month":3,
+    "Attack Name":"Oracle.WebLogic.Server.wls-wsat.Component.Code.Injection",
+    "Count":129
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"ALFA.TEaM.Web.Shell",
+    "Count":231
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"PHPUnit.Eval-stdin.PHP.Remote.Code.Execution",
+    "Count":65
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"ZGrab.Scanner",
+    "Count":55
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Censys.io.Scanner",
+    "Count":42
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"HTTP.URI.SQL.Injection",
+    "Count":22
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Mirai.Botnet",
+    "Count":11
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Web.Server.Password.File.Access",
+    "Count":8
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Apache.HTTP.Server.cgi-bin.Path.Traversal",
+    "Count":6
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Weaver.E-Cology.Beanshell.Remote.Code.Execution",
+    "Count":6
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Arcserve.Unified.Data.Protection.Path.Traversal",
+    "Count":5
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Yifan.YF325.httpd.debug.credentials.Authentication.Bypass",
+    "Count":5
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"anji-plus.AJ-Report.swagger-ui.Authentication.Bypass",
+    "Count":5
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Generic.Path.Traversal.Detection",
+    "Count":4
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Multiple.Routers.GPON.formLogin.Remote.Command.Injection",
+    "Count":4
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"Remote.CMD.Shell",
+    "Count":3
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"SystemBC.Botnet",
+    "Count":3
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"ffuf.Web.Fuzzer",
+    "Count":3
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"PHP.Malicious.Shell",
+    "Count":2
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"D-Link.Devices.HNAP.SOAPAction-Header.Command.Execution",
+    "Count":1
+  },
+  {
+    "month":7,
+    "week_of_month":4,
+    "Attack Name":"HTTP.GET.Request.Path.Traversal",
+    "Count":1
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "accuracy": 0.8585257917300512,
+  "report": {
+    "ALFA.TEaM.Web.Shell": {
+      "precision": 0.975793991416309,
+      "recall": 1.0,
+      "f1-score": 0.9877487183943001,
+      "support": 11368.0
+    },
+    "AWStats.Rawlog.Plugin.Logfile.Parameter.Input.Validation": {
+      "precision": 0.9418145956607495,
+      "recall": 1.0,
+      "f1-score": 0.9700355510411376,
+      "support": 1910.0
+    },
+    "Apache.Log4j.Error.Log.Remote.Code.Execution": {
+      "precision": 0.2835820895522388,
+      "recall": 0.09844559585492228,
+      "f1-score": 0.14615384615384616,
+      "support": 193.0
+    },
+    "Apache.Struts.2.ClassLoader.Parameter.Interceptor": {
+      "precision": 0.2808586762075134,
+      "recall": 1.0,
+      "f1-score": 0.43854748603351956,
+      "support": 157.0
+    },
+    "Atlassian.Confluence.CVE-2021-26084.Remote.Code.Execution": {
+      "precision": 0.9031007751937985,
+      "recall": 0.8726591760299626,
+      "f1-score": 0.8876190476190476,
+      "support": 267.0
+    },
+    "Bash.Function.Definitions.Remote.Code.Execution": {
+      "precision": 0.4099099099099099,
+      "recall": 0.3408239700374532,
+      "f1-score": 0.3721881390593047,
+      "support": 267.0
+    },
+    "Censys.io.Scanner": {
+      "precision": 0.9912060301507538,
+      "recall": 0.9937027707808564,
+      "f1-score": 0.9924528301886792,
+      "support": 794.0
+    },
+    "Cross.Site.Scripting": {
+      "precision": 0.34664861205145564,
+      "recall": 0.8146380270485283,
+      "f1-score": 0.48634528615530753,
+      "support": 1257.0
+    },
+    "DirBuster.Web.Server.Scanner": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3104.0
+    },
+    "Generic.Path.Traversal.Detection": {
+      "precision": 0.6175972927241963,
+      "recall": 0.2906050955414013,
+      "f1-score": 0.3952355170546833,
+      "support": 1256.0
+    },
+    "HTTP.GET.Request.Path.Traversal": {
+      "precision": 0.3333333333333333,
+      "recall": 0.011904761904761904,
+      "f1-score": 0.022988505747126436,
+      "support": 168.0
+    },
+    "HTTP.Request.URI.Path.Traversal": {
+      "precision": 0.6717171717171717,
+      "recall": 0.3111111111111111,
+      "f1-score": 0.42525979216626697,
+      "support": 855.0
+    },
+    "HTTP.URI.SQL.Injection": {
+      "precision": 0.6226012793176973,
+      "recall": 0.45803921568627454,
+      "f1-score": 0.5277903298689561,
+      "support": 1275.0
+    },
+    "PHPUnit.Eval-stdin.PHP.Remote.Code.Execution": {
+      "precision": 0.956369982547993,
+      "recall": 0.775654635527247,
+      "f1-score": 0.8565846033606878,
+      "support": 1413.0
+    },
+    "Remote.CMD.Shell": {
+      "precision": 0.3352941176470588,
+      "recall": 0.252212389380531,
+      "f1-score": 0.2878787878787879,
+      "support": 226.0
+    },
+    "SystemBC.Botnet": {
+      "precision": 0.9333333333333333,
+      "recall": 0.693069306930693,
+      "f1-score": 0.7954545454545454,
+      "support": 202.0
+    },
+    "TP-Link.Archer.AX21.luci.stok.Command.Injection": {
+      "precision": 0.9727272727272728,
+      "recall": 0.9427312775330396,
+      "f1-score": 0.9574944071588367,
+      "support": 227.0
+    },
+    "Web.Server.Password.File.Access": {
+      "precision": 0.4441340782122905,
+      "recall": 0.22268907563025211,
+      "f1-score": 0.2966417910447761,
+      "support": 714.0
+    },
+    "ZGrab.Scanner": {
+      "precision": 0.9622775800711744,
+      "recall": 0.9883040935672515,
+      "f1-score": 0.9751172015867292,
+      "support": 1368.0
+    },
+    "ffuf.Web.Fuzzer": {
+      "precision": 0.9979013641133263,
+      "recall": 0.999474513925381,
+      "f1-score": 0.9986873195064321,
+      "support": 1903.0
+    },
+    "accuracy": 0.8585257917300512,
+    "macro avg": {
+      "precision": 0.6990100742943788,
+      "recall": 0.6533032508244834,
+      "f1-score": 0.6410111852736485,
+      "support": 28924.0
+    },
+    "weighted avg": {
+      "precision": 0.8725165026919262,
+      "recall": 0.8585257917300512,
+      "f1-score": 0.8523989414190586,
+      "support": 28924.0
+    }
+  }
+}
